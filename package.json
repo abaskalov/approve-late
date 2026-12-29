@@ -1,0 +1,24 @@
+{
+  "name": "approve-late",
+  "version": "1.0.0",
+  "private": true,
+  "description": "What does your agent say when a person approves after it stopped waiting?",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "preincident": "npm install --prefer-offline --no-audit --no-fund --loglevel=error",
+    "incident": "node src/incident.ts",
+    "test": "tsc && node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/server": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
